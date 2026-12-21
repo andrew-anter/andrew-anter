@@ -81,4 +81,3 @@ I'm a product engineer: I take things from an idea to a running system, and I st
 | Project | Contribution | Status |
 |---|---|---|
 | **[ReGreet](https://github.com/rharish101/ReGreet)** — greetd greeter (Rust/GTK4) | [#173: friendly message on authentication failure](https://github.com/rharish101/ReGreet/pull/173) — raw PAM `AUTH_ERR` → "Authentication failed", deliberately generic because `pam_faillock` lockouts share the error; raw detail kept in the log | **Merged** (2026-10-29) |
-| **[avante.nvim](https://github.com/avante-corp/avante.nvim)** — AI coding assistant for Neovim | [#3310: replace os.remove with recursive libuv deletion in llm_tools](https://github.com/avante-corp/avante.nvim/pull/3310) | Open |
